@@ -1,5 +1,22 @@
 from pathlib import Path
 
+# Presentation
+
+[View Project Presentation](presentation/presentation.pdf)
+
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Weather Forecast
+![Forecast](screenshots/forecast.png)
+
+### Figma Design
+![Figma Design]([https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1&t=KlwGr2auAxdjQ2Ic-1](https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1\&t=KlwGr2auAxdjQ2Ic-1))
+
+
+
 readme = r"""# Weather Forecast
 
 A simple, responsive weather forecast website built with **HTML, CSS, and JavaScript**. Users can search for a city, view its current weather and a five-day forecast, save favorite cities, and get basic clothing and umbrella advice.
@@ -103,33 +120,6 @@ https://ru.wikipedia.org/api/rest_v1/page/summary/Bishkek
 ```
 
 The image is taken from the response's `originalimage.source` field, or from `thumbnail.source` if the original image is unavailable.
-
-## Project Structure
-
-```text
-webWether-main/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-│
-├── ayzat/
-│   ├── index.html
-│   └── script.js
-│
-└── .github/
-    └── workflows/
-        └── static.yml
-```
-
-- `index.html` — the main page structure and interface elements.
-- `style.css` — colors, layout, cards, responsive rules, and visual styling.
-- `script.js` — city search, API requests, weather display, forecast, favorites, and advice.
-- `.github/workflows/static.yml` — GitHub Actions workflow for deployment.
-- `ayzat/` — contains copies of the HTML and JavaScript files in this project.
-
-The main GitHub Pages workflow publishes the repository root (`.`), where the main `index.html` file is located.
 
 ## Installation
 
@@ -254,6 +244,3 @@ An internet connection is required for API requests. If an API is unavailable, t
 **College:** Ala-Too  
 """
 
-out = Path("/mnt/data/README.md")
-out.write_text(readme, encoding="utf-8")
-print(f"Created: {out}")
