@@ -2,7 +2,8 @@ from pathlib import Path
 
 # Presentation
 
-[View Project Presentation]([presentation/presentation.pptx](https://github.com/ayzataibekova-svg/webWether/blob/ec367662920a10d8fd3876a2e73a08e9916a6218/wether%20ap](https://canva.link/ivknz0249vbskck))
+[View Project Presentation wether app.pdf](https://github.com/user-attachments/files/36160886/wether.app.pdf)
+)
 
 ## Screenshots
 
