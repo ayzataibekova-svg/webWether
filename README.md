@@ -7,9 +7,9 @@ from pathlib import Path
 
 ## Screenshots
 
-[оОо](https://github.com/ayzataibekova-svg/webWether/blob/851467ee5397a6bae8adf65cb985badbc6d112d7/Screenshot%202026-12-10%20165124.png)
+[оОо](https://githubcom/user-attachments/851467ee5397a6bae8adf65cb985badbc6d112d7/Screenshot%202026-12-10%20165124.png)
 
-[ОоО]([https://github.com/ayzataibekova-svg/webWether/blob/035d32493821355ef1b439c043533ab1818fb908/Screenshot%202026-12-10%20165124.png](https://github.com/ayzataibekova-svg/webWether/blob/8439fd889152d463f3079671659c837fda735ef9/Screenshot%202026-12-10%20165207.png))
+[ОоО](https://github.com/ayzataibekova-svg/webWether/blob/8439fd889152d463f3079671659c837fda735ef9/Screenshot%202026-12-10%20165207.png)
 
 ### Figma Design
 ![Figma Design]([https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1&t=KlwGr2auAxdjQ2Ic-1](https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1\&t=KlwGr2auAxdjQ2Ic-1))
