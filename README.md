@@ -2,12 +2,12 @@ from pathlib import Path
 
 # Presentation
 
-[View Project Presentation wether app.pdf](https://github.com/user-attachments/files/36160886/wether.app.pdf)
-)
+[View Project Presentation](https://github.com/user-attachments/files/36160886/wether.app.pdf)
+
 
 ## Screenshots
 
-[оОо](webWether/blob/d45549e85ceba8d1b0a179dd4be5e69c410e6821/Screenshot%202026-12-10%20165124.png)
+[оОо](https://github.com/ayzataibekova-svg/webWether/blob/851467ee5397a6bae8adf65cb985badbc6d112d7/Screenshot%202026-12-10%20165124.png)
 
 [ОоО](https://github.com/ayzataibekova-svg/webWether/blob/035d32493821355ef1b439c043533ab1818fb908/Screenshot%202026-12-10%20165124.png)
 
