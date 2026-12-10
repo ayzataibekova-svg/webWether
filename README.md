@@ -6,8 +6,7 @@ from pathlib import Path
 
 ## Screenshots
 
-### Homepage
-![Homepage](screenshots/homepage.png)
+![оОо]([screenshots/homepage.png](https://github.com/ayzataibekova-svg/webWether/blob/831b2a2a6739431dba0912aa4007356098b4394c/Screenshot%202026-12-10%20165124.png))
 
 ### Weather Forecast
 ![Forecast](screenshots/forecast.png)
