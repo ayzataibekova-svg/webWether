@@ -2,13 +2,13 @@ from pathlib import Path
 
 # Presentation
 
-[View Project Presentation]([presentation/presentation.pdf](https://github.com/ayzataibekova-svg/webWether/blob/ec367662920a10d8fd3876a2e73a08e9916a6218/wether%20app.pdf))
+[View Project Presentation]([presentation/presentation.pdf](https://github.com/ayzataibekova-svg/webWether/blob/ec367662920a10d8fd3876a2e73a08e9916a6218/wether%20app.pptx))
 
 ## Screenshots
 
-[оОо](d45549e85ceba8d1b0a179dd4be5e69c410e6821/Screenshot%202026-12-10%20165124.png)
+[оОо](webWether/blob/d45549e85ceba8d1b0a179dd4be5e69c410e6821/Screenshot%202026-12-10%20165124.png)
 
-[ОоО](imagin/421eb27a42fca1c9182ae17cf82e936e6ffb036e/Screenshot%202026-12-10%20165207.png)
+[ОоО](webWether/blob/d45549e85ceba8d1b0a179dd4be5e69c410e6821/Screenshot%202026-12-10%20165124.png)
 
 ### Figma Design
 ![Figma Design]([https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1&t=KlwGr2auAxdjQ2Ic-1](https://www.figma.com/design/rZqWm2Fq5u9HMNOuu5TMoc/Portfolio-UI---Web---Mobile--Community-?node-id=0-1\&t=KlwGr2auAxdjQ2Ic-1))
