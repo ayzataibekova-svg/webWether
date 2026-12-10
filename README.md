@@ -7,7 +7,7 @@ from pathlib import Path
 
 ## Screenshots
 
-[оОо](https://githubcom/user-attachments/851467ee5397a6bae8adf65cb985badbc6d112d7/Screenshot%202026-12-10%20165124.png)
+[оОо](https://github.com/ayzataibekova-svg/webWether/blob/2507f46a93f5263655e9feb79d7d35c159dbc556/Screenshot%202026-12-10%20165124.png)
 
 [ОоО](https://github.com/ayzataibekova-svg/webWether/blob/8439fd889152d463f3079671659c837fda735ef9/Screenshot%202026-12-10%20165207.png)
 
