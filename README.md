@@ -2,8 +2,7 @@ from pathlib import Path
 
 # Presentation
 
-[View Project Presentation](https://github.com/user-attachments/files/36160886/wether.app.pdf)
-
+[View Project Presentation](https://drive.google.com/file/d/1gHtVpnaeBgqb2f6GkqmmT4tqe_fvI2Nk/view?usp=sharing)
 
 ## Screenshots
 
