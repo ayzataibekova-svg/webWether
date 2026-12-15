@@ -304,3 +304,17 @@ footer a {
     font-size: 55px;
   }
 }
+
+/* Температура больше 20 */
+body.hot {
+  background: linear-gradient(135deg, #ffd6a5, #ffb36b);
+}
+body.warm {
+  background: linear-gradient(135deg, #fff3b0, #ffe066);
+}
+body.cool {
+  background: linear-gradient(135deg, #bde0fe, #89c2f0);
+}
+body.cold {
+  background: linear-gradient(135deg, #315b85, #142d4e);
+}
