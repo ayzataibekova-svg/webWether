@@ -21,6 +21,21 @@ const favoritesBar = document.querySelector("#favoritesBar");
 const cityImageWrap = document.querySelector("#cityImageWrap");
 const cityImage = document.querySelector("#cityImage");
 
+function changeBackground(temp) {
+  document.body.classList.remove("hot", "warm", "cool", "cold");
+
+  if (temp > 20) {
+    document.body.classList.add("hot");
+  } else if (temp >= 10) {
+    document.body.classList.add("warm");
+  } else if (temp >= 0) {
+    document.body.classList.add("cool");
+  } else {
+    document.body.classList.add("cold");
+  }
+}
+
+
 const WEATHER = {
   0: { text: "Ясно", emoji: "☀️" },
   1: { text: "Преимущественно ясно", emoji: "🌤️" },
@@ -232,7 +247,8 @@ function renderCurrent(place, current, tz) {
   const code = current?.weather_code;
   const temp = current?.temperature_2m;
   const wind = current?.wind_speed_10m;
-
+  changeBackground(temp);
+  
   const wm = WEATHER[code] || {
     text: "Неизвестно",
     emoji: "❔"
